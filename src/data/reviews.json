@@ -1,0 +1,26 @@
+[
+  {
+    "id": "review-1",
+    "name": "Atty. Asherah Sedillo",
+    "rating": 5,
+    "source": "Verified Facebook Review",
+    "image": "public/images/reviews/reviewer_1.jpg",
+    "quote": "Dr. Neng has been taking care of my eyes' health for years! She is so patient, kind, wonderful and so helpful when it comes to choosing frames. I will never go anywhere else! Thank you, Doc! You're the BEST!"
+  },
+  {
+    "id": "review-2",
+    "name": "Ms. Hanna Francesca Bonita",
+    "rating": 5,
+    "source": "Verified Facebook Review",
+    "image": "public/images/reviews/reviewer_2.jpg",
+    "quote": "Best eye care center. My entire family goes here and we always get the best experience each time we visit. They got a wide range of frames with the latest trends that can fit your style."
+  },
+  {
+    "id": "review-3",
+    "name": "Ms. Maliksha Thomas",
+    "rating": 5,
+    "source": "Verified Facebook Review",
+    "image": "public/images/reviews/reviewer_3.jpg",
+    "quote": "Thank you so much Doc Neng! Thanks for the fantastic care you provide me. Your expertise and professionalism are truly exceptional. I highly recommend you to anyone seeking top-notch eye care!"
+  }
+]
